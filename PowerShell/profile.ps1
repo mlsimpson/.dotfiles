@@ -56,7 +56,13 @@ function gst { git status }
 
 function gitclog { git log --graph --abbrev-commit --decorate --date=relative --format=format:'%C(bold blue)%h%C(reset) - %C(bold green)(%ar)%C(reset) %C(white)%s%C(reset) %C(dim white)- %an%C(reset)%C(bold yellow)%d%C(reset)' --all }
 
-function lsda { lsd -lah --group-directories-first --hyperlink=auto }
+# Remove the built-in Get-ChildItem alias
+Remove-Alias -Name ls -Force -ErrorAction SilentlyContinue
+
+# Map ls to lsd with long format, hidden files, and human-readable sizes
+function ls {
+    lsd -lah --group-directories-first @args
+}
 
 Set-PSReadLineOption -EditMode Emacs
 Set-PSReadLineOption -PredictionSource HistoryAndPlugin
