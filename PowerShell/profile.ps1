@@ -1,4 +1,4 @@
-oh-my-posh init pwsh --config "$env:POSH_THEMES_PATH/half-life.omp.json" | Invoke-Expression
+oh-my-posh init pwsh --config half-life | Invoke-Expression
 
 Import-Module -Name Terminal-Icons
 
