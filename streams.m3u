@@ -70,7 +70,7 @@ https://favorites.stream.publicradio.org/favorites.mp3?cb=9932342365
 #EXTINF:,<-cliqhop--> blips'n'bleeps backed w/ beats.
 http://ice.somafm.com/cliqhop
 #EXTINF:,CVGM.net - Oldschool Video Game And Demoscene Music
-http://radio.cvgm.net:8000/cvgm192
+https://slacker.cvgm.net/cvgm192
 #EXTINF:,=Dark Asylum Radio= For The Digitally Insane
 http://94.23.218.80:8020/
 #EXTINF:,DARK.STEP
@@ -85,8 +85,10 @@ http://ice1.somafm.com/digitalis-128-aac
 http://paris.discovertrance.com:8006/
 #EXTINF:,DnBRadio.com
 http://ildnb1.dnbradio.com:8000/dnbradio_main.mp3
+#EXTINF:,Doomed: Where every day is Halloween: Dark industrial/ambient music for tortured souls. [SomaFM]
+http://ice6.somafm.com/doomed-128-mp3
 #EXTINF:,Drift Radio
-https://boogie.drift.radio:8443/rdj
+https://drift.radio:8443/rdj
 #EXTINF:,Drone Zone: Atmospheric ambient space music. Serve Best Chilled. Safe with most medications. [SomaFM]
 http://ice1.somafm.com/dronezone-128.mp3
 #EXTINF:,Dub Step Beyond: Dubstep0, Dub and Deep Bass. May damage speakers at high volume.
@@ -142,7 +144,7 @@ https://nyc-prod-catalyst-0.lp-playback.studio/hls/video+85c28sa2o8wppm58/1_0/in
 #EXTINF:,Lush: Mostly female vocals with an electronic influence. [SomaFM]
 http://ice.somafm.com/lush
 #EXTINF:,Mission Control: Celebrating NASA and space explorers everywhere.
-http://ice.somafm.com/missioncontrol
+http://ice6.somafm.com/missioncontrol-128-mp3
 #EXTINF:,n5md Radio. Emotional Experiments in Music.
 http://ice4.somafm.com/n5md-128-mp3
 #EXTINF:,Nectarine Demoscene Radio
@@ -165,7 +167,7 @@ https://stream-mixtape-geo.ntslive.net/mixtape5
 https://stream-mixtape-geo.ntslive.net/mixtape3
 #EXTINF:,NTS Feelings
 https://stream-mixtape-geo.ntslive.net/mixtape27
-#EXTINF2:,NTS Field Recordings
+#EXTINF:,NTS Field Recordings
 https://stream-mixtape-geo.ntslive.net/mixtape23
 #EXTINF:,NTS Island Time
 https://stream-mixtape-geo.ntslive.net/mixtape21
@@ -230,7 +232,9 @@ http://192.111.140.6:9772/stream
 #EXTINF:,SceneSat
 http://sc.scenesat.com:8000/
 #EXTINF:,Secret Agent: The soundtrack for your stylish, mysterious, dangerous life. For Spys and P.I.'s too!
-http://ice.somafm.com/secretagent
+http://ice6.somafm.com/secretagent-128-mp3
+#EXTINF:,SF 10-33: Ambient music mixed with the sounds of San Francisco public safety radio traffic. [SomaFM]
+http://ice6.somafm.com/sf1033-128-mp3
 #EXTINF:,Sheena's Jungle Room
 http://stream0.wfmu.org/sheena
 #EXTINF:,SLAY Radio
@@ -242,13 +246,13 @@ http://media-ice.musicradio.com/ChillMP3
 #EXTINF:,SomaFM presents: Indie Pop Rocks!
 http://ice.somafm.com/indiepop
 #EXTINF:,SomaFM's Black Rock FM: From the Playa to the world0, where every Saturday night is Burn Night
-http://ice.somafm.com/brfm
+http://ice6.somafm.com/brfm-128-mp3
 #EXTINF:,Sonic Universe: Nu Jazz plus avant-garde Euro Jazz: Transcending the boundaries of jazz with experimental takes on tradition.
 http://ice.somafm.com/sonicuniverse
 #EXTINF:,Space Station Soma: Tune in0, turn on0, space out. Ambient and mid-tempo electronica.
 http://ice.somafm.com/spacestation
 #EXTINF:,stereoanime.net
-https://radio.stereoanime.net/listen/stereoanime/128
+https://radio.stereoanime.com/listen/stereoanime/128
 #EXTINF:,Sub FM
 http://subfm.radioca.st/Sub.FM
 #EXTINF:,Suburbs of Goa: Desi-influenced Asian world beats.
@@ -288,7 +292,7 @@ https://14023.live.streamtheworld.com/WABE_HD2_CLASSICAL.mp3
 #EXTINF:,WABE-FM-HD3 NEWS
 https://26113.live.streamtheworld.com/WABE_HD3_NEWS.mp3
 #EXTINF:,WBAI Stereo Stream
-http://stream.wbai.org:8000/wbai_128
+https://streaming.wbai.org/wbai_verizon
 #EXTINF:,Weather for the Blind
 https://partneraudio.wavefarm.org/weatherfortheblind.mp3
 #EXTINF:,WETA Classical
@@ -311,5 +315,3 @@ https://s7.voscast.com:8693/stream
 http://vps-260b74e9.vps.ovh.net:8000/
 #EXTINF:,Yggdrasil Radio
 http://yggdrasilradio.net:8000/;stream.nsv
-#EXTINF:,Beesball
-https://georgiatech.leanstream.co/GT0103-MP3
