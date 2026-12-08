@@ -48,7 +48,7 @@ http://kathy.torontocast.com:3330/
 #EXTINF:,BAGeL Radio
 http://ais-sa3.cdnstream1.com/2606_128.mp3
 #EXTINF:,Beat Blender: A late night blend of deep-house & downtempo chill.
-http://ice.somafm.com/beatblender
+http://ice6.somafm.com/beatblender-128-mp3
 #EXTINF:,Big B Radio #APOP
 https://antares.dribbcast.com/proxy/apop
 #EXTINF:,Big B Radio #CPOP
@@ -142,7 +142,7 @@ https://kxci.broadcasttool.stream/play
 #EXTINF:,The Lot Radio
 https://nyc-prod-catalyst-0.lp-playback.studio/hls/video+85c28sa2o8wppm58/1_0/index.m3u8
 #EXTINF:,Lush: Mostly female vocals with an electronic influence. [SomaFM]
-http://ice.somafm.com/lush
+http://ice6.somafm.com/lush-128-mp3
 #EXTINF:,Mission Control: Celebrating NASA and space explorers everywhere.
 http://ice6.somafm.com/missioncontrol-128-mp3
 #EXTINF:,n5md Radio. Emotional Experiments in Music.
@@ -288,7 +288,7 @@ http://curiosity.shoutca.st:8019/stream
 #EXTINF:,WABE-FM-HD1
 https://26113.live.streamtheworld.com/WABEFM_HD1.mp3
 #EXTINF:,WABE-FM-HD2 Classical
-https://14023.live.streamtheworld.com/WABE_HD2_CLASSICAL.mp3
+https://17803.live.streamtheworld.com/WABE_HD2_CLASSICAL.mp3
 #EXTINF:,WABE-FM-HD3 NEWS
 https://26113.live.streamtheworld.com/WABE_HD3_NEWS.mp3
 #EXTINF:,WBAI Stereo Stream
