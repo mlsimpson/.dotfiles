@@ -87,6 +87,8 @@ http://paris.discovertrance.com:8006/
 http://ildnb1.dnbradio.com:8000/dnbradio_main.mp3
 #EXTINF:,Doomed: Where every day is Halloween: Dark industrial/ambient music for tortured souls. [SomaFM]
 http://ice6.somafm.com/doomed-128-mp3
+#EXTINF:,The DOS Station
+https://dosradio.com/listen/the-dos-station/radio.mp3
 #EXTINF:,Drift Radio
 https://drift.radio:8443/rdj
 #EXTINF:,Drone Zone: Atmospheric ambient space music. Serve Best Chilled. Safe with most medications. [SomaFM]
@@ -145,6 +147,8 @@ https://nyc-prod-catalyst-0.lp-playback.studio/hls/video+85c28sa2o8wppm58/1_0/in
 http://ice6.somafm.com/lush-128-mp3
 #EXTINF:,Mission Control: Celebrating NASA and space explorers everywhere.
 http://ice6.somafm.com/missioncontrol-128-mp3
+#EXTINF:,The MOD Station
+https://amiga-radio.com/listen/the_mod_station/radio.mp3
 #EXTINF:,n5md Radio. Emotional Experiments in Music.
 http://ice4.somafm.com/n5md-128-mp3
 #EXTINF:,Nectarine Demoscene Radio
@@ -258,7 +262,7 @@ http://subfm.radioca.st/Sub.FM
 #EXTINF:,Suburbs of Goa: Desi-influenced Asian world beats.
 http://ice1.somafm.com/suburbsofgoa-128-mp3
 #EXTINF:,The SID Station
-http://23.81.35.187:8144/stream
+https://c64radio.com/listen/the_sid_station/radio.mp3
 #EXTINF:,threv.net music
 http://threv.net:8006/
 #EXTINF:,threv.net demoscene
